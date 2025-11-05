@@ -1,6 +1,6 @@
 # **Yihan Wang Design**  
 *Tradition × Future*  
-*Founded by [Yihan Wang](https://github.com/yihanw29/wiki-yihanwang)*
+*Founded by [Yihan Wang](https://github.com/yihanw29/yihan-wang/wiki)*
 
 ---
 
