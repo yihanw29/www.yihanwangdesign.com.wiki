@@ -21,4 +21,56 @@ We value clarity, integrity, and the courage to rethink.
 © 2025 **Yihan Wang Design**  
 All rights reserved.  
 [[Home]] | [[Design-Philosophy]] | [[Projects]] | [[Research-and-Insights]]  
-*Tradition × Future — Yihan Wang Design*
+*# **Research & Insights**  
+## Research Focus
+
+Our studio explores how **design thinking** can reinterpret and modernize traditional knowledge systems.  
+We see research not as documentation, but as transformation — a process of turning insight into creation.
+
+Key areas of exploration:
+- Cultural translation in design  
+- Human-centered innovation  
+- Visual semiotics and meaning  
+- Technology’s emotional dimension  
+
+---
+
+## Methodology
+
+We combine analytical and intuitive methods:  
+- Observation → Abstraction → Reconstruction  
+- Visual analysis → Contextual synthesis  
+- Data-informed creativity  
+
+
+
+## Research Focus
+
+Our studio explores how **design thinking** can reinterpret and modernize traditional knowledge systems.  
+We see research not as documentation, but as transformation — a process of turning insight into creation.
+
+Key areas of exploration:
+- Cultural translation in design  
+- Human-centered innovation  
+- Visual semiotics and meaning  
+- Technology’s emotional dimension  
+
+---
+
+## Methodology
+
+We combine analytical and intuitive methods:  
+- Observation → Abstraction → Reconstruction  
+- Visual analysis → Contextual synthesis  
+- Data-informed creativity  
+
+---
+
+## Publications
+
+Coming soon.
+---
+
+[[Home]] | [[Design-Philosophy]] | [[Projects]] | [[Contact]]  
+*Designed Between Worlds — Yihan Wang Design*
+
