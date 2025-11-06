@@ -3,6 +3,7 @@
 ## Core Beliefs
 
 Designed Between Worlds.
+
 We see design as a language that translates invisible ideas into tangible form.  
 Every line, color, and material tells a story — a conversation between logic and emotion.
 
