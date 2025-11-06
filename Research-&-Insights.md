@@ -44,6 +44,7 @@ We combine analytical and intuitive methods:
 ---
 
 ## Publications
+
 Coming soon.
 ---
 
