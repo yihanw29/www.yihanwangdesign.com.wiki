@@ -50,7 +50,3 @@ Coming soon.
 [[Home]] | [[Design-Philosophy]] | [[Projects]] | [[Contact]]  
 *Designed Between Worlds — Yihan Wang Design*
 
----
-
-[[Home]] | [[Design-Philosophy]] | [[Projects]] | [[Contact]]  
-*Tradition × Future — Yihan Wang Design*
