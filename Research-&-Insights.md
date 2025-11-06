@@ -19,13 +19,7 @@ We combine analytical and intuitive methods:
 - Visual analysis → Contextual synthesis  
 - Data-informed creativity  
 
----
 
-# **Research & Insights**  
-*Tradition × Future*  
-*Founded by [Yihan Wang](https://github.com/yihanw29/wiki-yihanwang)*
-
----
 
 ## Research Focus
 
@@ -54,7 +48,7 @@ Coming soon.
 ---
 
 [[Home]] | [[Design-Philosophy]] | [[Projects]] | [[Contact]]  
-*Tradition × Future — Yihan Wang Design*
+*Designed Between Worlds — Yihan Wang Design*
 
 ---
 
