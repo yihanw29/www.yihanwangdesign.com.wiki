@@ -1,5 +1,5 @@
 # **Yihan Wang Design**  
-*Tradition × Future*  
+*Designed Between Worlds.*  
 *Founded by [Yihan Wang](https://github.com/yihanw29/yihan-wang/wiki)*
 
 ---
@@ -65,4 +65,4 @@ We believe that timeless design grows from cultural depth and human understandin
 © 2025 **Yihan Wang Design**  
 All rights reserved.  
 [www.yihanwangdesign.com](https://www.yihanwangdesign.com)  
-*Tradition × Future*
+*Designed Between Worlds.*
