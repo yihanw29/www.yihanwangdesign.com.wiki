@@ -4,7 +4,7 @@
 - [[Home|Home]]
 - [[Design-Philosophy|Design Philosophy]]
 - [[Projects|Projects]]
-- [[Research-and-Insights|Research & Insights]]
+- [[Research-and-Insights|Research and Insights]]
 - [[Contact|Contact]]
 
 ---
