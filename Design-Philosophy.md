@@ -2,6 +2,7 @@
 
 ## Core Beliefs
 
+Designed Between Worlds.
 We see design as a language that translates invisible ideas into tangible form.  
 Every line, color, and material tells a story — a conversation between logic and emotion.
 
@@ -32,4 +33,4 @@ Our work draws inspiration from:
 ---
 
 [[Home]] | [[Projects]] | [[Research-and-Insights]] | [[Contact]]  
-*Tradition × Future — Yihan Wang Design*
+*Designed Between Worlds — Yihan Wang Design*
