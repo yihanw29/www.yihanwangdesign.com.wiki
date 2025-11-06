@@ -34,4 +34,4 @@ For collaboration or media inquiries, please reach out through our contact page.
 ---
 
 [[Home]] | [[Design-Philosophy]] | [[Research-and-Insights]] | [[Contact]]  
-*Tradition × Future — Yihan Wang Design*
+*Designed Between Worlds — Yihan Wang Design*
