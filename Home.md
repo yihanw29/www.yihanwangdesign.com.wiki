@@ -62,7 +62,7 @@ We believe that timeless design grows from cultural depth and human understandin
 
 ---
 
-© 2025 **Yihan Wang Design**  
+© 2026 **Yihan Wang Design**  
 All rights reserved.  
 [www.yihanwangdesign.com](https://www.yihanwangdesign.com)  
 *Designed Between Worlds.*
